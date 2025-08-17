@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
-import { FaDownload, FaFileAlt, FaGraduationCap, FaBriefcase, FaCertificate } from 'react-icons/fa';
+import { FaDownload, FaFileAlt, FaGraduationCap, FaCertificate } from 'react-icons/fa';
 
 const Resume = () => {
   const [ref, inView] = useInView({

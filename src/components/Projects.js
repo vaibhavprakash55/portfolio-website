@@ -1,8 +1,8 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
-import { FaGithub, FaExternalLinkAlt, FaCode, FaDatabase, FaChartBar } from 'react-icons/fa';
-import { SiFlask, SiPython } from 'react-icons/si';
+import { FaGithub, FaExternalLinkAlt, FaCode, FaChartBar } from 'react-icons/fa';
+import { SiPython } from 'react-icons/si';
 
 const Projects = () => {
   const [ref, inView] = useInView({

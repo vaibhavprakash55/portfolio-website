@@ -2,7 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
 import { 
-  FaPython, FaJava, FaDatabase, FaHtml5, FaCss3Alt, FaJs, 
+  FaPython, FaDatabase, FaHtml5, FaCss3Alt, FaJs, 
   FaGitAlt, FaGithub, FaChartBar, FaServer 
 } from 'react-icons/fa';
 import { SiFlask, SiPowerbi } from 'react-icons/si';
